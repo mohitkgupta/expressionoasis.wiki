@@ -60,5 +60,3 @@ It is a free software, however you can do favor:
 * By connecting with us on Facebook at https://www.facebook.com/VedantaTree and on Twitter at @VedantaTree
 
 Thank you!
-
-**~A product developed by VedantaTree**
